@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¡Hola Mundo! - Una Experiencia Web Interactiva</title>
+    <meta name="description" content="Una hermosa página de bienvenida interactiva de 'Hola Mundo' con efectos visuales modernos, micro-interacciones y diseño responsivo.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome para iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Contenedor de Blobs Animados de Fondo -->
+    <div class="blob-container">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <!-- Contenedor Principal -->
+    <main class="app-container">
+        <header class="header">
+            <div class="logo">
+                <i class="fa-solid fa-code logo-icon"></i>
+                <span>Antigravity Dev</span>
+            </div>
+            <h1 class="sr-only">Hola Mundo - Página Web Interactiva</h1>
+        </header>
+
+        <section class="card-section">
+            <div class="glass-card" id="interactive-card">
+                <div class="card-glow" id="card-glow"></div>
+                <div class="card-content">
+                    <span class="badge">Práctica 3: Automatización</span>
+                    
+                    <h2 class="greeting-title" id="greeting-text">¡Hola Mundo!</h2>
+                    
+                    <p class="greeting-subtitle" id="greeting-desc">
+                        Bienvenido a esta página web interactiva y moderna. Diseñada con una estética premium, efectos de desenfoque de fondo (glassmorphism) y animaciones fluidas.
+                    </p>
+
+                    <div class="interactive-controls">
+                        <button class="btn btn-primary" id="btn-change-lang" aria-label="Cambiar idioma del saludo">
+                            <i class="fa-solid fa-language"></i>
+                            <span>Cambiar Idioma</span>
+                        </button>
+                        
+                        <button class="btn btn-secondary" id="btn-toggle-theme" aria-label="Cambiar tema de color">
+                            <i class="fa-solid fa-wand-magic-sparkles"></i>
+                            <span>Efecto Especial</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <p>Creado con <i class="fa-solid fa-heart heart-icon"></i> para Práctica 3</p>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
